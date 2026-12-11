@@ -51,6 +51,14 @@
       "required": false,
       "value": "false"
     },
+    "Viewonce": {
+      "description": "Auto viewonce to owner youid.",
+      "value": "true"
+    },
+    "antiedit": {
+      "description": "Enable Anti Edit to detect edited messages and forward the original and edited content to the owner youid.",
+      "value": "true"
+    },
     "antidelete": {
       "description": "Set true to enable or false to disable this feature",
       "required": false,
